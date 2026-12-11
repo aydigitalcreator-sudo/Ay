@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpMe - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 style="color: #e74c3c;">🚨 Admin Dashboard</h2>
+    
+    <button onclick="window.location.href='index.html'" style="background: #2c3e50; color: white; padding: 10px; border: none; border-radius: 4px; margin-bottom: 20px;">⬅️ Back to App</button>
+
+    <div id="admin-loading">Loading data...</div>
+
+    <div id="admin-content" style="display: none;">
+        <h3>Reported Posts</h3>
+        <div id="reports-list"></div>
+
+        <h3 style="margin-top: 30px;">All Users</h3>
+        <div id="users-list"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

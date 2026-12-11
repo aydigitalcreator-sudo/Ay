@@ -1,0 +1,38 @@
+body { 
+    background: #000; 
+    color: #fff; 
+    padding: 0; 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    overflow-x: hidden; 
+}
+
+/* Feed */
+.feed-container { height: 100vh; overflow-y: scroll; scroll-snap-type: y mandatory; padding-bottom: 60px; }
+.feed-item { height: 100vh; width: 100%; scroll-snap-align: start; position: relative; background: #111; }
+.feed-image { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
+
+/* Overlay */
+.feed-overlay { position: absolute; bottom: 80px; left: 15px; right: 80px; z-index: 10; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); padding: 20px 10px 10px 10px; border-radius: 8px; }
+.feed-title { font-size: 20px; font-weight: bold; margin-bottom: 5px; }
+.feed-desc { font-size: 14px; margin-bottom: 10px; }
+.feed-badge { background: #f1c40f; color: #000; padding: 2px 6px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+
+/* Side Buttons */
+.side-actions { position: absolute; right: 10px; bottom: 100px; display: flex; flex-direction: column; align-items: center; z-index: 10; gap: 20px; }
+.action-btn { background: none; border: none; color: white; font-size: 24px; cursor: pointer; text-align: center; }
+.action-btn span { display: block; font-size: 12px; margin-top: 5px; }
+
+/* Top Tabs */
+.top-tabs { position: absolute; top: 20px; width: 100%; display: flex; justify-content: center; gap: 20px; z-index: 10; font-weight: bold; color: rgba(255,255,255,0.6); text-shadow: 1px 1px 2px black; }
+.top-tabs span { cursor: pointer; }
+.top-tabs .active { color: white; border-bottom: 2px solid white; padding-bottom: 5px; }
+
+/* Bottom Nav */
+.bottom-nav { position: fixed; bottom: 0; left: 0; width: 100%; background: #000; display: flex; justify-content: space-around; padding: 10px 0; border-top: 1px solid #333; z-index: 100; align-items: center; }
+.nav-btn { background: none; border: none; color: #888; font-size: 24px; display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+.nav-btn.active { color: white; }
+.nav-btn span:not(.nav-icon) { font-size: 10px; margin-top: 3px; }
+
+/* Card style */
+.card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
